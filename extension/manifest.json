@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Tab Audio Recorder",
+  "description": "Records audio playing in the active browser tab, converts it to MP3, and downloads the recording.",
+  "version": "1.0",
+  "permissions": ["tabCapture", "offscreen", "activeTab", "storage"],
+  "host_permissions": ["http://localhost:3000/*"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_popup": "popup.html" }
+}
